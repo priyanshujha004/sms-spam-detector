@@ -1,0 +1,29 @@
+BANK MUSCAT SYNTHETIC BANKING SMS EVALUATION REPORT
+==========================================================
+Dataset: banking_sms.csv (140 synthetic messages)
+Holdout test size: 26 messages across 4 template groups
+Dev reference size: 114 messages across 12 template groups
+
+1. RULE-BASED BANKING ENGINE METRICS (Holdout, Zero Template Leakage):
+  Accuracy:  88.46%
+  Precision: 100.00%
+  Recall:    62.50%
+  F1-Score:  76.92%
+  Confusion Matrix (rows=actual [legit, phish], cols=predicted [legit, phish]):
+    TN=18, FP=0, FN=3, TP=5
+
+2. FULL SYNTHETIC DATASET RULE-BASED METRICS:
+  Accuracy:  87.14%
+  Precision: 100.00%
+  Recall:    75.68%
+  F1-Score:  86.15%
+
+3. COMBINED SYSTEM (ML + Banking Engine) METRICS:
+  Holdout Accuracy:  88.46%
+  Holdout Precision: 85.71%
+  Holdout Recall:    75.00%
+  Holdout F1-Score:  80.00%
+  Full Set Accuracy: 85.71%
+  Full Set F1-Score: 85.29%
+
+Machine-readable JSON saved to: /Users/priyanshujha/sms-spam-detector/message-analytics/data/banking_evaluation_results.json

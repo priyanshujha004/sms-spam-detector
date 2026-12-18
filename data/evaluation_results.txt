@@ -1,0 +1,35 @@
+SMS SPAM DETECTOR - EVALUATION REPORT
+==========================================
+Dataset: SMSSpamCollection
+Total messages: 5572
+Held-out test messages: 836
+Evaluation method: Logistic Regression model on test partition (15%).
+Sentence Transformer embeddings are used as fixed features.
+
+Accuracy: 0.9773 (97.73%)
+
+Classification report:
+              precision    recall  f1-score   support
+
+         ham       0.98      0.99      0.99       724
+        spam       0.94      0.88      0.91       112
+
+    accuracy                           0.98       836
+   macro avg       0.96      0.94      0.95       836
+weighted avg       0.98      0.98      0.98       836
+
+Confusion matrix (rows=actual [ham, spam], columns=predicted [ham, spam]):
+[[718   6]
+ [ 13  99]]
+
+BANKING RISK RULE SMOKE TEST
+==========================================
+Normal account credit: expected=0, predicted=0, risk_score=0
+KYC and account threat: expected=1, predicted=1, risk_score=70
+OTP phishing: expected=1, predicted=1, risk_score=75
+Reward bait: expected=1, predicted=1, risk_score=25
+Card debit alert: expected=0, predicted=0, risk_score=0
+Smoke-test agreement: 5/5 (100.00%)
+
+These five synthetic cases are a smoke test, not a representative
+banking dataset or a reliable estimate of real-world accuracy.

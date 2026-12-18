@@ -1,0 +1,141 @@
+message,label,scenario,source_type,template_group
+"Dear Customer, your Account ending in 4102 has been credited with OMR 450.000 on 24-Oct-2026. Available balance: OMR 1,120.500. Bank Muscat.",legitimate,credit_alert,synthetic,legit_credit_alert
+"Bank Muscat: Salary credit of OMR 1,200.000 received for Account XX8921. Available balance is OMR 1,840.150.",legitimate,credit_alert,synthetic,legit_credit_alert
+Your account 3021 has been credited with OMR 85.000 via Mobile Payment. Ref: MP782910. Bank Muscat.,legitimate,credit_alert,synthetic,legit_credit_alert
+Inward remittance credit: OMR 320.000 credited to Account ending 1198. Thank you for banking with Bank Muscat.,legitimate,credit_alert,synthetic,legit_credit_alert
+"Dear customer, cash deposit of OMR 200.000 completed at CDM Seeb Branch to account ending 6612. Available balance: OMR 540.000.",legitimate,credit_alert,synthetic,legit_credit_alert
+Dividend payment of OMR 34.500 credited to your Bank Muscat investment account 9012 on 15-Oct. Balance: OMR 210.000.,legitimate,credit_alert,synthetic,legit_credit_alert
+Account XX5431 credited with OMR 15.000 from Ali Al-Balushi via instant transfer. Available balance: OMR 78.400. Bank Muscat.,legitimate,credit_alert,synthetic,legit_credit_alert
+Refund processed: OMR 28.900 credited back to your Bank Muscat debit card ending 7731 from Talabat. Ref: RF99281.,legitimate,credit_alert,synthetic,legit_credit_alert
+"Interest credited: OMR 4.250 added to your Bank Muscat saving account ending 3381. Balance OMR 4,120.250.",legitimate,credit_alert,synthetic,legit_credit_alert
+"Dear Customer, your Bank Muscat account ending 5012 has been credited with OMR 600.000 from Ministry of Finance.",legitimate,credit_alert,synthetic,legit_credit_alert
+Bank Muscat Debit Card ending 5519 was used for POS purchase of OMR 18.700 at Lulu Hypermarket on 25-Oct. Avail Bal: OMR 345.200.,legitimate,debit_alert,synthetic,legit_debit_alert
+ATM withdrawal of OMR 50.000 completed at Qurum ATM using Card XX9012. Available balance: OMR 420.000. Bank Muscat.,legitimate,debit_alert,synthetic,legit_debit_alert
+"Dear Customer, OMR 12.500 was debited from your account XX1209 for utility bill payment to Omantel. Ref: BM889102.",legitimate,debit_alert,synthetic,legit_debit_alert
+Bank Muscat: Debit card ending 3411 debited for OMR 4.200 at Shell Al-Khuwair. Remaining balance: OMR 115.800.,legitimate,debit_alert,synthetic,legit_debit_alert
+Standing order executed: OMR 150.000 debited from account 4819 for house loan installment. Bank Muscat.,legitimate,debit_alert,synthetic,legit_debit_alert
+Online purchase of OMR 42.100 authorized on Card ending 8219 at Amazon EU. Available balance: OMR 650.900. Bank Muscat.,legitimate,debit_alert,synthetic,legit_debit_alert
+Bank Muscat: OMR 7.000 debited for Cinema ticket booking. Card ending 0021. Available bal: OMR 89.000.,legitimate,debit_alert,synthetic,legit_debit_alert
+Transfer of OMR 25.000 from Account 3410 to Said Al-Harthi completed successfully. Ref: TR771829. Bank Muscat.,legitimate,debit_alert,synthetic,legit_debit_alert
+"Dear Customer, your credit card XX6501 debited with OMR 35.000 at VOX Cinemas. Available limit: OMR 965.000. Bank Muscat.",legitimate,debit_alert,synthetic,legit_debit_alert
+Bank Muscat alert: Debit card 9128 debited OMR 22.400 at Carrefour Mall of Oman. Avail Bal OMR 190.100.,legitimate,debit_alert,synthetic,legit_debit_alert
+"Your OTP for Bank Muscat Internet Banking login is 839201. Valid for 3 minutes. Do not share this OTP with anyone, including bank staff.",legitimate,otp_delivery,synthetic,legit_otp_delivery
+OTP 472190 for online payment of OMR 35.000 on Card ending 1284. Bank Muscat will never ask for your OTP or PIN. Never disclose it.,legitimate,otp_delivery,synthetic,legit_otp_delivery
+Bank Muscat: Use verification code 551920 to authenticate mobile banking registration. Valid for 5 mins. Do not share your code.,legitimate,otp_delivery,synthetic,legit_otp_delivery
+Your One-Time Password (OTP) is 109283 for beneficiary addition. Valid for 2 minutes. Bank staff will never request your OTP.,legitimate,otp_delivery,synthetic,legit_otp_delivery
+Bank Muscat: 681029 is your one-time verification password for debit card activation. Please do not disclose this code to anyone.,legitimate,otp_delivery,synthetic,legit_otp_delivery
+Your OTP is 928341 for instant transfer of OMR 100.000 to Fatima Al-Zadjali. Never share your password or OTP with any caller.,legitimate,otp_delivery,synthetic,legit_otp_delivery
+Bank Muscat security code: 318902 for profile update. Valid for 180 seconds. Never give this code to third parties.,legitimate,otp_delivery,synthetic,legit_otp_delivery
+Do not share this OTP. Your code for Bank Muscat e-commerce transaction is 745129. Valid for 5 mins.,legitimate,otp_delivery,synthetic,legit_otp_delivery
+Bank Muscat: One-time verification code is 630192 for ATM PIN reset. Do not disclose to anyone. Bank Muscat will never ask for it.,legitimate,otp_delivery,synthetic,legit_otp_delivery
+Your authentication OTP is 418290. Valid for 3 minutes for Bank Muscat Mobile App session. Keep this code confidential.,legitimate,otp_delivery,synthetic,legit_otp_delivery
+"Dear Customer, available balance in your Bank Muscat Account 4920 is OMR 890.350. Ledger balance: OMR 890.350.",legitimate,balance_notification,synthetic,legit_balance_inquiry
+"Mini statement: Acct XX1029. Last 3 txns: -OMR 15.000, +OMR 250.000, -OMR 8.200. Avail Bal: OMR 430.100. Bank Muscat.",legitimate,balance_notification,synthetic,legit_balance_inquiry
+Bank Muscat: Your monthly statement for Account ending 8812 for September 2026 has been generated and sent to your registered email.,legitimate,balance_notification,synthetic,legit_balance_inquiry
+"Dear Customer, your Credit Card ending 3319 payment of OMR 120.000 is due on 05-Nov-2026. Total outstanding OMR 340.000. Bank Muscat.",legitimate,balance_notification,synthetic,legit_balance_inquiry
+"Bank Muscat loan account update: Principal outstanding OMR 8,450.000. Next installment date 28-Nov-2026.",legitimate,balance_notification,synthetic,legit_balance_inquiry
+"Your reward points balance is 3,240 points as of 20-Oct-2026. Redeem points on Bank Muscat Mobile Banking. Thank you.",legitimate,balance_notification,synthetic,legit_balance_inquiry
+"Dear Customer, fixed deposit 8910 matured. Principal OMR 5,000.000 and interest OMR 185.000 credited to savings account. Bank Muscat.",legitimate,balance_notification,synthetic,legit_balance_inquiry
+"Bank Muscat: Current account balance alert. Acct ending 7012 balance is OMR 2,410.800.",legitimate,balance_notification,synthetic,legit_balance_inquiry
+"Dear Customer, Bank Muscat branches will remain closed on Thursday for the official holiday. Digital channels and ATMs remain operational 24/7.",legitimate,service_notification,synthetic,legit_service_notification
+Bank Muscat scheduled maintenance: Mobile Banking services will be temporarily unavailable on Sunday from 2:00 AM to 4:00 AM.,legitimate,service_notification,synthetic,legit_service_notification
+Notice: Cheque book request for Account XX4421 has been processed and is ready for collection at Al-Ghubrah Branch. Bank Muscat.,legitimate,service_notification,synthetic,legit_service_notification
+Bank Muscat: Your new debit card has been dispatched via Oman Post with tracking ID OP982144. Delivery within 3 working days.,legitimate,service_notification,synthetic,legit_service_notification
+"Dear Customer, your registered mobile number for Bank Muscat alerts was successfully verified at branch. Thank you.",legitimate,service_notification,synthetic,legit_service_notification
+Bank Muscat: ATM at Ruwi High Street is temporarily out of service for upgrade. Nearest ATM available at Ruwi Main Branch.,legitimate,service_notification,synthetic,legit_service_notification
+"Dear Cardholder, your renewed Bank Muscat credit card ending in 9081 is ready for collection at your home branch.",legitimate,service_notification,synthetic,legit_service_notification
+Bank Muscat: Please note that daily ATM cash withdrawal limits can now be customized directly from your Mobile Banking App.,legitimate,service_notification,synthetic,legit_service_notification
+"Dear Customer, your standing order for OMR 50.000 to Charity account was successfully registered. Bank Muscat.",legitimate,service_notification,synthetic,legit_service_notification
+"Bank Muscat: As per Central Bank of Oman guidelines, branch operating hours during Ramadan will be 9:00 AM to 1:00 PM.",legitimate,service_notification,synthetic,legit_service_notification
+Discover the benefits of green home financing. Explore solar energy financing solutions at https://www.bankmuscat.com. Terms apply.,legitimate,service_notification,synthetic,legit_marketing_with_url
+"Dear Customer, review updated terms for international wire transfers on our website www.bankmuscat.com/terms. Bank Muscat.",legitimate,service_notification,synthetic,legit_marketing_with_url
+Bank Muscat: Enjoy exclusive dining discounts with your Asalah Visa Signature card. Visit https://www.bankmuscat.com/cards for details.,legitimate,service_notification,synthetic,legit_marketing_with_url
+Learn about our safe digital banking practices and security guidelines at https://www.bankmuscat.com/security. Bank Muscat.,legitimate,service_notification,synthetic,legit_marketing_with_url
+Apply for educational finance with competitive profit rates. Visit www.bankmuscat.com or call 24795555. Bank Muscat.,legitimate,service_notification,synthetic,legit_marketing_with_url
+Bank Muscat: Download our latest Mobile Banking update from Google Play Store or Apple App Store for enhanced features.,legitimate,service_notification,synthetic,legit_marketing_with_url
+Explore Al-Mazyona savings scheme draws and prize criteria at https://www.bankmuscat.com/al-mazyona. Bank Muscat.,legitimate,service_notification,synthetic,legit_marketing_with_url
+"Dear Customer, check currency exchange rates and travel card options before your next trip at www.bankmuscat.com.",legitimate,service_notification,synthetic,legit_marketing_with_url
+"Bank Muscat Security Alert: Bank Muscat will never call or SMS asking for your OTP, PIN, password, or card CVV. Stay vigilant against fraud.",legitimate,security_advisory,synthetic,edge_security_advisory
+Fraud awareness: Beware of fraudulent callers claiming to be from Bank Muscat asking to verify your civil ID or share your OTP. Never share credentials.,legitimate,security_advisory,synthetic,edge_security_advisory
+Bank Muscat: Do not share your banking passwords or verification codes with anyone. Official staff will never ask for secret numbers.,legitimate,security_advisory,synthetic,edge_security_advisory
+Protect your account: Bank Muscat never sends SMS requesting you to transfer funds to safe accounts or verify via unverified links.,legitimate,security_advisory,synthetic,edge_security_advisory
+Public awareness reminder from Bank Muscat: Always check the sender identity and report suspicious messages to our Call Centre at 24795555.,legitimate,security_advisory,synthetic,edge_security_advisory
+"Dear Customer, your inquiry ref #CS10928 has been received. Our team will contact you within 2 working days. Bank Muscat.",legitimate,service_notification,synthetic,edge_ambiguous_legit
+"Thank you for visiting Bank Muscat Madinat Qaboos branch. Please take a moment to rate our service today: 1 for poor, 5 for excellent.",legitimate,service_notification,synthetic,edge_ambiguous_legit
+"Dear Customer, your debit card PIN change request at ATM was completed successfully. If you did not request this, call 24795555.",legitimate,service_notification,synthetic,edge_ambiguous_legit
+Your biometric login has been activated on your device for Bank Muscat Mobile Banking. You can disable this anytime in app settings.,legitimate,service_notification,synthetic,edge_ambiguous_legit
+"Dear Customer, your car insurance policy with AXA under Bank Muscat bancassurance program will expire on 30-Nov-2026.",legitimate,service_notification,synthetic,edge_ambiguous_legit
+Bank Muscat: Your account is on hold. Reply with your 6-digit OTP immediately to avoid permanent deactivation.,phishing,otp_theft,synthetic,phish_otp_credential_theft
+"Dear Bank Muscat user, suspicious login detected. Please share the OTP sent to your phone to confirm your identity to support.",phishing,otp_theft,synthetic,phish_otp_credential_theft
+Bank Muscat Fraud Unit: Transaction of OMR 450 is pending. Please provide OTP to cancel fraudulent charge immediately.,phishing,otp_theft,synthetic,phish_otp_credential_theft
+Urgent Bank Muscat notice: Send your ATM PIN and online banking password to 98761234 to restore your online banking access.,phishing,otp_theft,synthetic,phish_otp_credential_theft
+Bank Muscat Security: An unauthorized device attempted login. Submit your OTP code and CVV at http://bankmuscat-auth.xyz to verify.,phishing,otp_theft,synthetic,phish_otp_credential_theft
+"To stop deduction of OMR 890 from your Bank Muscat account, please forward your OTP code to 94819201 immediately.",phishing,otp_theft,synthetic,phish_otp_credential_theft
+Bank Muscat Customer Support: Kindly share your OTP to complete urgent system verification and card reactivation.,phishing,otp_theft,synthetic,phish_otp_credential_theft
+Cardholder alert: Your debit card is locked. Share OTP received on mobile with bank officer to reactivate your services.,phishing,otp_theft,synthetic,phish_otp_credential_theft
+Bank Muscat: Enter your 4-digit card PIN and verification code at http://cbo-bankmuscat.top to unfreeze your bank balance.,phishing,otp_theft,synthetic,phish_otp_credential_theft
+Urgent from Bank Muscat: Reply with OTP within 5 minutes or your account will be suspended permanently.,phishing,otp_theft,synthetic,phish_otp_credential_theft
+"Dear Bank Muscat customer, your account has been suspended due to expired Civil ID. Update KYC immediately at http://bm-kyc-update.xyz",phishing,kyc_phishing,synthetic,phish_kyc_suspension_threat
+Bank Muscat Alert: Your ATM debit card has been blocked. Urgent KYC verification required. Update your Civil ID at http://bit.ly/bm-kyc2026,phishing,kyc_phishing,synthetic,phish_kyc_suspension_threat
+Final Warning from Bank Muscat: Your account will be deactivated within 24 hours. Update your KYC details now at http://bankmuscat-portal.top,phishing,kyc_phishing,synthetic,phish_kyc_suspension_threat
+"Dear Valued Customer, your banking services are suspended. Re-verify your resident card and KYC at http://muscat-verification.online to avoid closure.",phishing,kyc_phishing,synthetic,phish_kyc_suspension_threat
+Bank Muscat: Your online banking is blocked due to non-compliance with KYC regulations. Renew your KYC at http://192.168.1.80/kyc immediately.,phishing,kyc_phishing,synthetic,phish_kyc_suspension_threat
+Urgent Notice: Central Bank of Oman mandates immediate KYC update for all Bank Muscat accounts. Visit http://cbo-kyc-portal.xyz/update,phishing,kyc_phishing,synthetic,phish_kyc_suspension_threat
+Bank Muscat: Your account access has been restricted. Complete your national ID verification at http://bm-secure-kyc.site within 12 hours.,phishing,kyc_phishing,synthetic,phish_kyc_suspension_threat
+Account Deactivation Notice: Your Bank Muscat card is blocked. Upload your civil ID and debit card details at http://tinyurl.com/bm-unblock,phishing,kyc_phishing,synthetic,phish_kyc_suspension_threat
+"Dear Customer, your Bank Muscat services will be terminated today. Verify your KYC records immediately at http://bankmuscat-online.click",phishing,kyc_phishing,synthetic,phish_kyc_suspension_threat
+Bank Muscat: Urgent action required. Your account is frozen due to unverified KYC. Submit documents at http://muscatbank-verify.live,phishing,kyc_phishing,synthetic,phish_kyc_suspension_threat
+Bank Muscat: Dear customer your ATM card has been blocked. For assistance and reactivating card contact bank support WhatsApp +96891238472.,phishing,account_suspension,synthetic,phish_card_block_call_scam
+Warning: Your Bank Muscat card is disabled due to irregular activity. Call bank security officer immediately at 94109823 to unblock.,phishing,account_suspension,synthetic,phish_card_block_call_scam
+"Dear customer, your Bank Muscat account has been temporarily restricted. Call customer care agent at +96879102938 within 2 hours.",phishing,account_suspension,synthetic,phish_card_block_call_scam
+Bank Muscat Alert: Your debit card is blocked. Urgent action required to restore services. Contact card manager on WhatsApp at 98451029.,phishing,account_suspension,synthetic,phish_card_block_call_scam
+Security Notice: Bank Muscat account 8821 suspended by Central Bank. Call security desk at 91827364 immediately to prevent confiscation.,phishing,account_suspension,synthetic,phish_card_block_call_scam
+Bank Muscat: Your debit card was blocked due to multiple incorrect attempts. Call officer at 95123456 now to unblock your account.,phishing,account_suspension,synthetic,phish_card_block_call_scam
+"Dear customer, Bank Muscat has suspended your online banking. Contact support department on WhatsApp at 97654321 for instant restoration.",phishing,account_suspension,synthetic,phish_card_block_call_scam
+Bank Muscat Notice: Your card ending 3410 is blocked. Call our fraud department helpline 92345678 immediately to avoid card cancellation.,phishing,account_suspension,synthetic,phish_card_block_call_scam
+Card locked! Your Bank Muscat account has been restricted. Contact security desk via WhatsApp +96871239045 to reactivate your access.,phishing,account_suspension,synthetic,phish_card_block_call_scam
+Bank Muscat: Debit card blocked due to security alert. Call support officer at 93456789 urgently to unlock your account balance.,phishing,account_suspension,synthetic,phish_card_block_call_scam
+"Bank Muscat Fraud Department: Unauthorized login attempt from London. If not you, click http://bm-fraud-alert.top/dispute immediately.",phishing,bank_impersonation,synthetic,phish_bank_muscat_impersonation
+Official notice from Bank Muscat Security Team: Unusual transactions detected on your account. Urgent verification required at http://is.gd/bmsec,phishing,bank_impersonation,synthetic,phish_bank_muscat_impersonation
+Central Bank of Oman and Bank Muscat Fraud Unit: Your account is flagged for illegal funds. Verify identity at http://cbo-investigation.xyz,phishing,bank_impersonation,synthetic,phish_bank_muscat_impersonation
+Bank Muscat Head Office: Severe security breach detected. All cardholders must verify online banking credentials at http://bankmuscat-protect.site,phishing,bank_impersonation,synthetic,phish_bank_muscat_impersonation
+Bank Muscat Customer Helpline: Immediate action required. Your account is suspected of compromise. Visit http://bm-supportdesk.click,phishing,bank_impersonation,synthetic,phish_bank_muscat_impersonation
+ROP Oman and Bank Muscat Security: Account frozen due to suspicious activity. Act now to verify credentials at http://oman-bank-rop.xyz,phishing,bank_impersonation,synthetic,phish_bank_muscat_impersonation
+Bank Muscat Security Division: Someone added a new device to your account. Click http://cutt.ly/bm-security to terminate unauthorized device.,phishing,bank_impersonation,synthetic,phish_bank_muscat_impersonation
+Bank Muscat Fraud Prevention: We detected card cloning activity on your account. Verify card number and CVV at http://bankmuscat-card.top,phishing,bank_impersonation,synthetic,phish_bank_muscat_impersonation
+Bank Muscat IT Security: Security certificate expired on your online banking profile. Re-authenticate at http://bankmuscat-login.live,phishing,bank_impersonation,synthetic,phish_bank_muscat_impersonation
+Official Alert: Bank Muscat Security Desk requires immediate password reset due to data leak. Visit http://rb.gy/bm-reset to update.,phishing,bank_impersonation,synthetic,phish_bank_muscat_impersonation
+"Congratulations! You won 50,000 OMR in Bank Muscat 40th anniversary lucky draw. Claim your cash prize now at http://bit.ly/bm-draw40",phishing,fake_rewards,synthetic,phish_prize_lottery_reward
+"Bank Muscat: Your mobile number won 25,000 OMR Ramadan cash reward! Pay 30 OMR processing fee to release funds. Call 94810293 to claim.",phishing,fake_rewards,synthetic,phish_prize_lottery_reward
+"You have been selected for Bank Muscat Al-Mazyona special grant of 100,000 OMR. Claim your reward immediately at http://al-mazyona-prize.top",phishing,fake_rewards,synthetic,phish_prize_lottery_reward
+Bank Muscat Customer Reward: You have 850 OMR cashback reward expiring today. Click http://bankmuscat-cashback.xyz to transfer to your account.,phishing,fake_rewards,synthetic,phish_prize_lottery_reward
+"Congratulations! Your Bank Muscat account won 15,000 OMR in National Day lottery. Contact prize claim manager on WhatsApp at 91829031.",phishing,fake_rewards,synthetic,phish_prize_lottery_reward
+"Bank Muscat Promotion: You are approved for 5,000 OMR instant zero-interest loan. No documents needed. Transfer processing fee at http://bm-loan.click",phishing,fake_rewards,synthetic,phish_prize_lottery_reward
+"Dear Customer, you won a luxury gift package and 10,000 OMR from Bank Muscat. Submit your banking details at http://bm-gifts.site to collect.",phishing,fake_rewards,synthetic,phish_prize_lottery_reward
+"Bank Muscat Lucky Draw Winner: Your ticket 90218 won 30,000 OMR. Pay clearance fee of 45 OMR immediately at http://tinyurl.com/bm-prize-claim",phishing,fake_rewards,synthetic,phish_prize_lottery_reward
+Reward Alert: Bank Muscat loyalty points can be converted to 500 OMR cash. Claim before midnight at http://bm-points-redeem.online,phishing,fake_rewards,synthetic,phish_prize_lottery_reward
+"Congratulations customer! You have been awarded 20,000 OMR in Bank Muscat customer appreciation program. Call 96718290 to claim prize.",phishing,fake_rewards,synthetic,phish_prize_lottery_reward
+Bank Muscat Security: Your account is compromised. Transfer your money immediately to CBO secure safe account IBAN OM8901234567890 to protect funds.,phishing,payment_scam,synthetic,phish_safe_account_transfer
+Urgent Fraud Alert: Bank Muscat branch investigating internal breach. Move your balance to temporary reserve account at http://bm-safe-transfer.top,phishing,payment_scam,synthetic,phish_safe_account_transfer
+"Dear customer, to protect your savings from unauthorized seizure, send money to safety account 042190812 immediately. Bank Muscat Fraud Unit.",phishing,payment_scam,synthetic,phish_safe_account_transfer
+"Bank Muscat: An unauthorized transfer of OMR 1,500 is in progress. Pay cancellation processing fee of 20 OMR at http://bit.ly/bm-cancel-tx to stop it.",phishing,payment_scam,synthetic,phish_safe_account_transfer
+Your Bank Muscat account is under court freeze. Transfer funds to official clearing account within 2 hours or balance will be forfeited.,phishing,payment_scam,synthetic,phish_safe_account_transfer
+Bank Muscat: Activation fee of OMR 15.000 required to restore your blocked account. Pay now to account 918234 or visit http://bm-pay.xyz,phishing,payment_scam,synthetic,phish_safe_account_transfer
+Security Alert: Transfer all funds to Bank Muscat safe account 110928 immediately to prevent total account wipeout. Final warning.,phishing,payment_scam,synthetic,phish_safe_account_transfer
+"Dear customer, your inbound transfer of OMR 3,000 is on hold. Pay release fee of OMR 50 to clear remittance at http://bm-clearance.site",phishing,payment_scam,synthetic,phish_safe_account_transfer
+"Bank Muscat Alert: Payment of OMR 740.000 authorized at Dubai Gold Souk. If you did not authorize this, cancel immediately: http://bit.ly/bm-cancel740",phishing,unauthorized_activity,synthetic,phish_unauthorized_tx_panic
+Fraud Warning: OMR 350 debited from Bank Muscat account. Did not authorize? Call fraud prevention hotline immediately at 91092834.,phishing,unauthorized_activity,synthetic,phish_unauthorized_tx_panic
+"Bank Muscat: Purchase of OMR 1,200 on your debit card pending. If this was not you, cancel transaction now at http://cutt.ly/bm-dispute",phishing,unauthorized_activity,synthetic,phish_unauthorized_tx_panic
+"Bank Muscat Fraud Alert: International transfer of OMR 500 initiated. If not you, contact our security officer on WhatsApp +96898712345.",phishing,unauthorized_activity,synthetic,phish_unauthorized_tx_panic
+Suspicious transaction alert: OMR 89.000 charged to your Bank Muscat card. Dispute transaction immediately at http://bankmuscat-dispute.top,phishing,unauthorized_activity,synthetic,phish_unauthorized_tx_panic
+"Bank Muscat: Wire transfer of OMR 2,500 in progress to UK account. If unauthorized, stop payment urgently at http://is.gd/bm-stoppay",phishing,unauthorized_activity,synthetic,phish_unauthorized_tx_panic
+"Alert: Your Bank Muscat card was charged OMR 299.000 at Apple Store. If you did not make this purchase, call 94567812 immediately.",phishing,unauthorized_activity,synthetic,phish_unauthorized_tx_panic
+Bank Muscat Security: Unauthorized debit card usage in Istanbul. Stop transaction and secure card at http://bm-card-lock.xyz,phishing,unauthorized_activity,synthetic,phish_unauthorized_tx_panic
+Bank Muscat: Urgent update to mobile banking terms. Log in to your account through http://bit.ly/bankmuscat-login to agree and keep access.,phishing,suspicious_url,synthetic,phish_shortener_url_login
+"Dear Customer, you have 1 unread secure message from Bank Muscat management. Click http://tinyurl.com/bm-msg-portal to view securely.",phishing,suspicious_url,synthetic,phish_shortener_url_login
+Bank Muscat: Your online profile requires re-authentication within 24 hours. Sign in at http://192.168.0.105/bankmuscat to avoid account suspension.,phishing,suspicious_url,synthetic,phish_shortener_url_login
+Customer Advisory: New security patch for Bank Muscat online banking. Download and verify at http://bankmuscat-app.site/patch now.,phishing,suspicious_url,synthetic,phish_shortener_url_login
+Bank Muscat notification: Incomplete profile detected. Update your banking credentials at http://bm-online-portal.club to continue transactions.,phishing,suspicious_url,synthetic,phish_shortener_url_login
+"Dear Customer, check your Bank Muscat digital tax refund of OMR 75.000 at http://shorturl.at/bm-refund before it expires.",phishing,suspicious_url,synthetic,phish_shortener_url_login
+Bank Muscat: Account verification pending. Please log in immediately at http://bankmuscat-secure.top/auth to keep your debit card active.,phishing,suspicious_url,synthetic,phish_shortener_url_login
+Urgent Bank Muscat notice: Verify your phone number and login details at http://rb.gy/bm-verify-portal to prevent account block.,phishing,suspicious_url,synthetic,phish_shortener_url_login

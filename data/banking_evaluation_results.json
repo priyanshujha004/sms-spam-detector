@@ -1,0 +1,372 @@
+{
+  "dataset_path": "/Users/priyanshujha/sms-spam-detector/message-analytics/data/banking_sms.csv",
+  "total_messages": 140,
+  "holdout_messages": 26,
+  "dev_messages": 114,
+  "evaluation_notes": "Rule development was separated from the holdout evaluation partition using template_group to avoid template leakage. Rules were not tuned against holdout templates. Reported metrics reflect honest measured results on synthetic data.",
+  "holdout_evaluation": {
+    "split": "holdout_test",
+    "sample_count": 26,
+    "template_groups": [
+      "edge_ambiguous_legit",
+      "edge_security_advisory",
+      "legit_marketing_with_url",
+      "phish_shortener_url_login"
+    ],
+    "risk_level_distribution": {
+      "LOW": 16,
+      "MEDIUM": 5,
+      "HIGH": 5
+    },
+    "rule_based_metrics": {
+      "accuracy": 0.8846,
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1_score": 0.7692,
+      "confusion_matrix": {
+        "description": "rows=actual [legit, phish], columns=predicted [legit, phish]",
+        "matrix": [
+          [
+            18,
+            0
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "true_negatives": 18,
+        "false_positives": 0,
+        "false_negatives": 3,
+        "true_positives": 5
+      },
+      "classification_report": {
+        "legitimate": {
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1-score": 0.9230769230769231,
+          "support": 18.0
+        },
+        "phishing": {
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1-score": 0.7692307692307693,
+          "support": 8.0
+        },
+        "accuracy": 0.8846153846153846,
+        "macro avg": {
+          "precision": 0.9285714285714286,
+          "recall": 0.8125,
+          "f1-score": 0.8461538461538463,
+          "support": 26.0
+        },
+        "weighted avg": {
+          "precision": 0.901098901098901,
+          "recall": 0.8846153846153846,
+          "f1-score": 0.8757396449704142,
+          "support": 26.0
+        }
+      }
+    },
+    "combined_ml_and_rules_metrics": {
+      "accuracy": 0.8846,
+      "precision": 0.8571,
+      "recall": 0.75,
+      "f1_score": 0.8,
+      "confusion_matrix": {
+        "description": "rows=actual [legit, phish], columns=predicted [legit, phish]",
+        "matrix": [
+          [
+            17,
+            1
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "true_negatives": 17,
+        "false_positives": 1,
+        "false_negatives": 2,
+        "true_positives": 6
+      },
+      "classification_report": {
+        "legitimate": {
+          "precision": 0.8947368421052632,
+          "recall": 0.9444444444444444,
+          "f1-score": 0.918918918918919,
+          "support": 18.0
+        },
+        "phishing": {
+          "precision": 0.8571428571428571,
+          "recall": 0.75,
+          "f1-score": 0.8,
+          "support": 8.0
+        },
+        "accuracy": 0.8846153846153846,
+        "macro avg": {
+          "precision": 0.8759398496240601,
+          "recall": 0.8472222222222222,
+          "f1-score": 0.8594594594594596,
+          "support": 26.0
+        },
+        "weighted avg": {
+          "precision": 0.8831694621168306,
+          "recall": 0.8846153846153846,
+          "f1-score": 0.8823284823284823,
+          "support": 26.0
+        }
+      }
+    }
+  },
+  "dev_reference_evaluation": {
+    "split": "dev_reference",
+    "sample_count": 114,
+    "template_groups": [
+      "legit_balance_inquiry",
+      "legit_credit_alert",
+      "legit_debit_alert",
+      "legit_otp_delivery",
+      "legit_service_notification",
+      "phish_bank_muscat_impersonation",
+      "phish_card_block_call_scam",
+      "phish_kyc_suspension_threat",
+      "phish_otp_credential_theft",
+      "phish_prize_lottery_reward",
+      "phish_safe_account_transfer",
+      "phish_unauthorized_tx_panic"
+    ],
+    "risk_level_distribution": {
+      "LOW": 47,
+      "MEDIUM": 16,
+      "HIGH": 51
+    },
+    "rule_based_metrics": {
+      "accuracy": 0.8684,
+      "precision": 1.0,
+      "recall": 0.7727,
+      "f1_score": 0.8718,
+      "confusion_matrix": {
+        "description": "rows=actual [legit, phish], columns=predicted [legit, phish]",
+        "matrix": [
+          [
+            48,
+            0
+          ],
+          [
+            15,
+            51
+          ]
+        ],
+        "true_negatives": 48,
+        "false_positives": 0,
+        "false_negatives": 15,
+        "true_positives": 51
+      },
+      "classification_report": {
+        "legitimate": {
+          "precision": 0.7619047619047619,
+          "recall": 1.0,
+          "f1-score": 0.8648648648648649,
+          "support": 48.0
+        },
+        "phishing": {
+          "precision": 1.0,
+          "recall": 0.7727272727272727,
+          "f1-score": 0.8717948717948718,
+          "support": 66.0
+        },
+        "accuracy": 0.868421052631579,
+        "macro avg": {
+          "precision": 0.8809523809523809,
+          "recall": 0.8863636363636364,
+          "f1-score": 0.8683298683298684,
+          "support": 114.0
+        },
+        "weighted avg": {
+          "precision": 0.899749373433584,
+          "recall": 0.868421052631579,
+          "f1-score": 0.8688769741401321,
+          "support": 114.0
+        }
+      }
+    },
+    "combined_ml_and_rules_metrics": {
+      "accuracy": 0.8509,
+      "precision": 0.9455,
+      "recall": 0.7879,
+      "f1_score": 0.8595,
+      "confusion_matrix": {
+        "description": "rows=actual [legit, phish], columns=predicted [legit, phish]",
+        "matrix": [
+          [
+            45,
+            3
+          ],
+          [
+            14,
+            52
+          ]
+        ],
+        "true_negatives": 45,
+        "false_positives": 3,
+        "false_negatives": 14,
+        "true_positives": 52
+      },
+      "classification_report": {
+        "legitimate": {
+          "precision": 0.7627118644067796,
+          "recall": 0.9375,
+          "f1-score": 0.8411214953271028,
+          "support": 48.0
+        },
+        "phishing": {
+          "precision": 0.9454545454545454,
+          "recall": 0.7878787878787878,
+          "f1-score": 0.859504132231405,
+          "support": 66.0
+        },
+        "accuracy": 0.8508771929824561,
+        "macro avg": {
+          "precision": 0.8540832049306626,
+          "recall": 0.8626893939393939,
+          "f1-score": 0.8503128137792539,
+          "support": 114.0
+        },
+        "weighted avg": {
+          "precision": 0.8685102586975915,
+          "recall": 0.8508771929824561,
+          "f1-score": 0.8517640745874884,
+          "support": 114.0
+        }
+      }
+    }
+  },
+  "full_dataset_evaluation": {
+    "split": "full_synthetic_dataset",
+    "sample_count": 140,
+    "template_groups": [
+      "edge_ambiguous_legit",
+      "edge_security_advisory",
+      "legit_balance_inquiry",
+      "legit_credit_alert",
+      "legit_debit_alert",
+      "legit_marketing_with_url",
+      "legit_otp_delivery",
+      "legit_service_notification",
+      "phish_bank_muscat_impersonation",
+      "phish_card_block_call_scam",
+      "phish_kyc_suspension_threat",
+      "phish_otp_credential_theft",
+      "phish_prize_lottery_reward",
+      "phish_safe_account_transfer",
+      "phish_shortener_url_login",
+      "phish_unauthorized_tx_panic"
+    ],
+    "risk_level_distribution": {
+      "LOW": 63,
+      "MEDIUM": 21,
+      "HIGH": 56
+    },
+    "rule_based_metrics": {
+      "accuracy": 0.8714,
+      "precision": 1.0,
+      "recall": 0.7568,
+      "f1_score": 0.8615,
+      "confusion_matrix": {
+        "description": "rows=actual [legit, phish], columns=predicted [legit, phish]",
+        "matrix": [
+          [
+            66,
+            0
+          ],
+          [
+            18,
+            56
+          ]
+        ],
+        "true_negatives": 66,
+        "false_positives": 0,
+        "false_negatives": 18,
+        "true_positives": 56
+      },
+      "classification_report": {
+        "legitimate": {
+          "precision": 0.7857142857142857,
+          "recall": 1.0,
+          "f1-score": 0.88,
+          "support": 66.0
+        },
+        "phishing": {
+          "precision": 1.0,
+          "recall": 0.7567567567567568,
+          "f1-score": 0.8615384615384616,
+          "support": 74.0
+        },
+        "accuracy": 0.8714285714285714,
+        "macro avg": {
+          "precision": 0.8928571428571428,
+          "recall": 0.8783783783783784,
+          "f1-score": 0.8707692307692307,
+          "support": 140.0
+        },
+        "weighted avg": {
+          "precision": 0.8989795918367347,
+          "recall": 0.8714285714285714,
+          "f1-score": 0.8702417582417582,
+          "support": 140.0
+        }
+      }
+    },
+    "combined_ml_and_rules_metrics": {
+      "accuracy": 0.8571,
+      "precision": 0.9355,
+      "recall": 0.7838,
+      "f1_score": 0.8529,
+      "confusion_matrix": {
+        "description": "rows=actual [legit, phish], columns=predicted [legit, phish]",
+        "matrix": [
+          [
+            62,
+            4
+          ],
+          [
+            16,
+            58
+          ]
+        ],
+        "true_negatives": 62,
+        "false_positives": 4,
+        "false_negatives": 16,
+        "true_positives": 58
+      },
+      "classification_report": {
+        "legitimate": {
+          "precision": 0.7948717948717948,
+          "recall": 0.9393939393939394,
+          "f1-score": 0.8611111111111112,
+          "support": 66.0
+        },
+        "phishing": {
+          "precision": 0.9354838709677419,
+          "recall": 0.7837837837837838,
+          "f1-score": 0.8529411764705882,
+          "support": 74.0
+        },
+        "accuracy": 0.8571428571428571,
+        "macro avg": {
+          "precision": 0.8651778329197684,
+          "recall": 0.8615888615888616,
+          "f1-score": 0.8570261437908497,
+          "support": 140.0
+        },
+        "weighted avg": {
+          "precision": 0.8691953208082239,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.8567927170868348,
+          "support": 140.0
+        }
+      }
+    }
+  }
+}
