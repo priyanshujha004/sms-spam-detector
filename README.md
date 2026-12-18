@@ -164,12 +164,6 @@ jupyter notebook src/sms_spam_analytics.ipynb
 uvicorn src.api.main:app --reload --port 8000
 ```
 
-## 📚 Citation
-
-Almeida, T. & Hidalgo, J. (2011). SMS Spam Collection [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CC84
-
-## 👤 Author
-
 **Din**
 
 ## 📄 License
